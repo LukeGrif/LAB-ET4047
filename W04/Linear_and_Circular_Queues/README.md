@@ -3,7 +3,7 @@
 **Module:** ET4047 · **Author:** Luke Griffin
 **University of Limerick — Department of Electronic & Computer Engineering**
 
-📄 **View the full lab document online:** https://lukegrif.github.io/W04-LAB-ET4047/viewer.html?lab=queues
+📄 **View the full lab document online:** https://lukegrif.github.io/LAB-ET4047/W04/viewer.html?lab=queues
 
 > This is **Option 2** of the two Week 04 labs. See the [Week 04 overview](../README.md).
 

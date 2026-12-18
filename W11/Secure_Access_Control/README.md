@@ -3,7 +3,7 @@
 **Module:** ET4047 · **Author:** Luke Griffin
 **University of Limerick — Department of Electronic & Computer Engineering**
 
-📄 **View the full lab document online:** https://lukegrif.github.io/W11-LAB-ET4047/viewer.html?lab=secure
+📄 **View the full lab document online:** https://lukegrif.github.io/LAB-ET4047/W11/viewer.html?lab=secure
 
 ---
 

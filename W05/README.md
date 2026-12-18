@@ -3,7 +3,7 @@
 **Module:** ET4047 · **Author:** Luke Griffin
 **University of Limerick — Department of Electronic & Computer Engineering**
 
-🌐 **Open the lab online:** https://lukegrif.github.io/W05-LAB-ET4047/
+🌐 **Open the lab online:** https://lukegrif.github.io/LAB-ET4047/W05/
 
 In this lab you send data from an Arduino back to itself, then between two
 Arduinos, then scramble every message with a **Caesar cipher** so that only a
